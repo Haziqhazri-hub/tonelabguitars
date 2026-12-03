@@ -25,4 +25,4 @@ Jika telefon dalam Low Power Mode menyekat autoplay, butang "Main video" muncul 
 ## Masih placeholder
 - Waktu operasi ialah dummy (ditanda dalam laman).
 - Alamat penuh: hanya "Setapak, Kuala Lumpur".
-- og:image guna laluan relatif; tukar ke URL penuh selepas ada domain.
+- Alamat live: https://tonelabguitars.haziqhazriibrahim.workers.dev (og:url, og:image dan canonical dalam build.py). Tukar di build.py jika guna domain sendiri.

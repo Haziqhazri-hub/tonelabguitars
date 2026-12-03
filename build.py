@@ -1,6 +1,6 @@
 # Jana public/index.html daripada src/body.html (src/body.html juga dipakai untuk preview).
 b=open('src/body.html').read()
 i=b.index('<style>'); head=b[:i]; rest=b[i:]; j=rest.index('</style>')+8
-og='<meta property="og:title" content="Tone Lab Guitars, Setapak KL">\n<meta property="og:description" content="Setup gitar dari RM60 dan kelas gitar RM70 sesi 2 jam. WhatsApp 019-679 5884.">\n<meta property="og:image" content="assets/kelas-poster.jpg">\n'
+og='<meta property="og:title" content="Tone Lab Guitars, Setapak KL">\n<meta property="og:description" content="Setup gitar dari RM60 dan kelas gitar RM70 sesi 2 jam. WhatsApp 019-679 5884.">\n<meta property="og:image" content="https://tonelabguitars.haziqhazriibrahim.workers.dev/assets/og-image.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:url" content="https://tonelabguitars.haziqhazriibrahim.workers.dev/">\n<meta property="og:type" content="website">\n<meta property="og:locale" content="ms_MY">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="canonical" href="https://tonelabguitars.haziqhazriibrahim.workers.dev/">\n'
 html='<!doctype html>\n<html lang="ms">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'+head.replace('<meta name="claude:viewport-fit-sides" content="cover">\n','')+og+rest[:j]+'\n</head>\n<body>\n'+rest[j:]+'\n</body>\n</html>\n'
 open('public/index.html','w').write(html)
